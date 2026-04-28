@@ -16,5 +16,5 @@ if persona=="adulto mayor":
         print("$490")
     else:
         print("$390")
-    print("la tarifa a pagar sera de:")
+    print("la tarifa a pagar sera de:"{valor})
     print("gracias por viajar con nosotros")
